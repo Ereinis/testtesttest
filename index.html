@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@400;700&family=Jost:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+DE+SAS:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <title>D'Ilr Services</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<script>
+const container = document.querySelector('.services-container');
+
+container.addEventListener('wheel', (e) => {
+  e.preventDefault();
+  container.scrollLeft += e.deltaY;
+});
+document.addEventListener("DOMContentLoaded", () => {
+
+  const reveals = document.querySelectorAll(".reveal");
+
+  reveals.forEach(el => el.classList.add("animate")); // start hidden
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("active");
+      }
+    });
+  }, { threshold: 0.15 });
+
+  reveals.forEach(el => observer.observe(el));
+
+});
+</script>
+<body>
+
+  <!-- HERO -->
+  <section class="hero reveal">
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+      <!-- MENU ICON -->
+      <div class="menu-icon">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+
+      <!-- LOGO -->
+      <!-- LOGO -->
+        <div class="logo">
+        <img src="Home Elements/logo.png" alt="D'ilr Services Logo">
+        </div>
+    </div>
+
+    <h1 style="font-family: 'Playfair', serif;">Pastërti pa kompromis</h1>
+    <p style="font-family: 'Jost', sans-serif;">Çdo sipërfaqe dhe detaj, me profesionalizëm absolut.</p>
+    <a href="#contact" class="btn">KONTAKTO</a>
+  </section>
+
+  <!-- SECOND PAGE -->
+  <section id="section2" class="section2 reveal">
+    <p style="font-family: 'Playfair', serif; font-size: 50px; font-weight: bold;">
+      D’ilr – është prekja finale, që i mungon ambienteve tuaja
+      për të arritur standardin e merituar.
+    </p>
+  </section>
+  <section class="top-section">
+  
+  <div class="top-text">
+    <h2>Cilësi dhe Besueshmëri</h2>
+
+    <p style="font-family: Futura;">D'Ilr Services është një kompani profesionale mirëmbajtjeje, e dedikuar për të ofruar shërbime pastrimi dhe higjienizimi me standarde të larta, në shërbim të pronave rezidenciale dhe komerciale.</p>
+
+    <p style="font-family: Futura;">Me një infrastrukturë të avancuar teknologjike dhe një ekip të përkushtuar ndaj perfeksionit, kemi besimin dhe kapacitetin për të përmbushur çdo kërkesë, pavarësisht kompleksitetit të saj. Qoftë një papastërti mikroskopike apo një fasadë e vështirë për t’u arritur, përkushtimi ynë ndaj cilësisë dhe detajeve garanton rezultate të shkëlqyera në çdo projekt.</p>
+  </div>
+
+  <div class="top-images">
+    <img src="img1.png" alt="">
+    <img src="img2.png" alt="">
+  </div>
+
+</section>
+
+<!-- VIDEO SECTION WITH ICONS -->
+<section class="video-section reveal">
+
+  <video autoplay muted loop>
+    <source src="video.mp4" type="video/mp4">
+  </video>
+
+  <div class="overlay">
+
+    <div class="feature">
+      <img src="icon1.png" alt="icon">
+      <span>Profesionalizëm</span>
+    </div>
+
+    <div class="feature">
+      <img src="icon2.png" alt="">
+      <span>Përkushtim</span>
+    </div>
+
+    <div class="feature">
+      <img src="icon3.png" alt="">
+      <span>Efikasitet & Rritje</span>
+    </div>
+
+  </div>
+
+</section>
+<section class="services-section reveal">
+
+  <div class="services-container">
+
+    <div class="service-card">
+      <img src="service/service1.png" alt="">
+      <h3>PASTRIM REZIDENCIAL</h3>
+      <div class="line"></div>
+      <p>Shërbim profesional pastrimi dhe mirëmbajtjeje për banesa, apartamente dhe vila, me qasje të strukturuar dhe vëmendje ndaj detajeve, përshtatemi me nevojat specifike të çdo hapësire, duke ofruar standard pastëtrtie që zgjat në kohë. </p>
+    </div>
+
+    <div class="service-card">
+      <img src="service/service2.png" alt="">
+      <h3>PASTRIM KOMERCIAL</h3>
+      <div class="line"></div>
+      <p>Zgjidhje profesionale për pastrimin dhe mirëmbajtjen e ambienteve të biznesit, përfshirë struktura shërbimi HoReCa dhe hapësira me fluks të lartë. Ofron standard të qëndrueshëm higjiene, organizim efikas dhe përshtatje sipas kërkesave operacionale të çdo biznesi.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="service/service3.png" alt="">
+      <h3>PASTRIM ME PRESION</h3>
+      <div class="line"></div>
+      <p>Pastrimi i sipërfaqeve të mëdha dhe të vështira, duke përdorur teknologji uji me presion të lartë. I përshtatshëm për ambiente industriale, makineri të rënda dhe dysheme të ashpra, oborre, mure të jashtme dhe çati.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="service/service4.png" alt="">
+      <h3>PASTRIM PAS-KONSTRUKSIONI</h3>
+      <div class="line"></div>
+      <p>Shërbim i specializuar për pastrimin e ambienteve pas konstruksionit. Me pajisje profesionale dhe solucione të dedikuara për çdo sipërfaqe, eliminojmë mbetjet e punimeve, pluhurin dhe papastërtitë më të vështira.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="service/service5.png" alt="">
+      <h3>PATRIM I TAPICERIVE</h3>
+      <div class="line"></div>
+      <p>Shërbim i specializuar për pastrimin në thellësi të divaneve, dyshekëve dhe tapicerive, që eliminon papastërtitë, alergjenët dhe mikroorganizmat pa dëmtuar materialin apo ngjyrën. Ky shërbim realizohet me kërkesë, në kombinim me shërbimet e tjera.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="service/service6.png" alt="">
+      <h3>PAKETA AIRBNB</h3>
+      <div class="line"></div>
+      <p>Një shërbim i dedikuar për mirëmbajtjen periodike të njësive AirBnB, që përfshin pastrimin, lavanderinë dhe një menaxhim më të lehtë të pronës në një paketë të vetme. që ambienti të jetë gjithmonë gati për pritjen e klientëve.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section reveal" id="contact">
+
+  <h2>Contact us</h2>
+
+  <div class="contact-container">
+
+    <div class="contact-box">
+      <img src="contact/phone.png" alt="">
+      <h3>Phone</h3>
+      <p>+355 69 205 9505</p>
+    </div>
+
+    <div class="contact-box">
+      <img src="contact/email.png" alt="">
+      <h3>Email</h3>
+      <p>dilrservices@gmail.com</p>
+    </div>
+
+    <div class="contact-box">
+      <img src="contact/location.png" alt="">
+      <h3>Address</h3>
+      <p>Rruga Frang Bardhi Lezhë</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- LOGO IMAGE SECTION -->
+<section class="contact-image reveal">
+  <img src="contact/background.png" alt="D'ilr Services">
+</section>
+</body>
+</html>
